@@ -94,8 +94,8 @@ export default function Layout() {
           ],
         },
       ]}
-      leftText="© 2024 Zahnarztpraxis Obfelden."
-      rightText="Design & Umsetzung durch Webild."
+      leftText="© 2026 Zahnarztpraxis Obfelden."
+      rightText="Design & Umsetzung durch Webgrowth.ch"
     />
       </SectionErrorBoundary>
     </StyleProvider>

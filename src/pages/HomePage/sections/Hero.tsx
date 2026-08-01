@@ -1,19 +1,19 @@
-// Created by add_section_from_catalog (HeroOverlay).
+// Created by add_section_from_catalog (HeroBillboard).
 
 import React from 'react';
-import HeroOverlay from '@/components/sections/hero/HeroOverlay';
+import HeroBillboard from '@/components/sections/hero/HeroBillboard';
 
 export default function HeroSection(): React.JSX.Element {
   return (
     <div data-webild-section="hero" data-section="hero" id="hero">
-      <HeroOverlay
+      <HeroBillboard
         tag="Familienpraxis im Säuliamt"
-        imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116746-lk0uxscs.jpg"
-        textAnimation="fade-blur"
         description="Willkommen in der Inhaberpraxis Obfelden. Dr. med. dent. Dr. Boris Dobler und sein Team bieten Ihnen eine moderne, prophylaxeorientierte Betreuung in entspannter Atmosphäre."
+        secondaryButton={{"text":"Jetzt anrufen","href":"tel:+41447600405"}}
+        imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116746-lk0uxscs.jpg"
         title="Zahnmedizin, die sich Zeit nimmt."
+        textAnimation="fade-blur"
         primaryButton={{"href":"#kontakt","text":"Termin anfragen"}}
-        secondaryButton={{"href":"tel:+41447600405","text":"Jetzt anrufen"}}
       />
     </div>
   );

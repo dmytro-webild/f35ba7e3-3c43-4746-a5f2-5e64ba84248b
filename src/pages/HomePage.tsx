@@ -7,7 +7,6 @@
 import React from 'react';
 import HeroSection from './HomePage/sections/Hero';
 import VorteileSection from './HomePage/sections/Vorteile';
-import BehandlungenSection from './HomePage/sections/Behandlungen';
 import TeamSection from './HomePage/sections/Team';
 import AblaufSection from './HomePage/sections/Ablauf';
 import FaqSection from './HomePage/sections/Faq';
@@ -22,8 +21,6 @@ import TestimonialSection from './HomePage/sections/Testimonial';export default 
       <AboutSection />
 
   <VorteileSection />
-
-  <BehandlungenSection />
 
   <TeamSection />
       <TestimonialSection />

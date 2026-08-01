@@ -15,20 +15,20 @@ export default function FaqSection(): React.JSX.Element {
           description="Antworten auf Ihre Anliegen rund um Ihre Zahngesundheit."
           items={[
             {
-              question: "Haben Sie neue Patienten willkommen?",
-              answer: "Ja, wir freuen uns jederzeit über neue Patienten aus dem Säuliamt.",
+              question: "Nehmen Sie neue Patientinnen und Patienten auf?",
+              answer: "Ja, jederzeit. Rufen Sie uns an oder nutzen Sie das Kontaktformular – wir finden zeitnah einen Termin für den Erstuntersuch.",
             },
             {
-              question: "Wie ist das mit der Angst?",
-              answer: "Wir nehmen uns Zeit und gehen Schritt für Schritt mit Ihnen vor.",
+              question: "Was kostet eine Behandlung?",
+              answer: "Vor jeder grösseren Behandlung erhalten Sie einen schriftlichen Kostenvoranschlag. Sie wissen also vorher, was auf Sie zukommt.",
             },
             {
-              question: "Wie hoch sind die Kosten?",
-              answer: "Wir klären Sie vorgängig umfassend über die Kosten auf.",
+              question: "Behandeln Sie auch Kinder?",
+              answer: "Ja. Wir nehmen uns bei Kindern besonders viel Zeit, damit der Zahnarztbesuch von Anfang an entspannt bleibt.",
             },
             {
-              question: "Bieten Sie Notfalltermine an?",
-              answer: "Ja, telefonisch jederzeit über unsere Praxisnummer erreichbar.",
+              question: "Wie oft sollte ich zur Dentalhygiene?",
+              answer: "Für die meisten Erwachsenen ein- bis zweimal pro Jahr. Bei Zahnfleischproblemen empfehlen wir kürzere Abstände – wir legen den passenden Rhythmus gemeinsam fest",
             },
           ]}
           textAnimation="fade"

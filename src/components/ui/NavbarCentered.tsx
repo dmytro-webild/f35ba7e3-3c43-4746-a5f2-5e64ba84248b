@@ -6,6 +6,7 @@ import Button from "@/components/ui/Button";
 
 interface NavbarCenteredProps {
   logo: string;
+  logoImageSrc?: string;
   navItems: { name: string; href: string }[];
   ctaButton: { text: string; href: string };
 }
@@ -19,7 +20,7 @@ const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string, on
   onClose?.();
 };
 
-const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
+const NavbarCentered = ({ logo, logoImageSrc, navItems, ctaButton }: NavbarCenteredProps) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -57,7 +58,13 @@ const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
         )}
       >
         <div className="relative mx-auto flex items-center justify-between h-full w-content-width">
-          <a href="/" className="text-xl font-medium text-foreground">{logo}</a>
+          <a href="/" className="text-xl font-medium text-foreground flex items-center">
+            {logoImageSrc ? (
+              <img src={logoImageSrc} alt={logo} className="h-10 w-auto" />
+            ) : (
+              logo
+            )}
+          </a>
 
           <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-6">
             {navItems.map((item) => (

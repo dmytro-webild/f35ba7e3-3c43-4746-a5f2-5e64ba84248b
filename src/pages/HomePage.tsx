@@ -14,10 +14,12 @@ import AblaufSection from './HomePage/sections/Ablauf';
 import FaqSection from './HomePage/sections/Faq';
 import KontaktSection from './HomePage/sections/Kontakt';
 
-export default function HomePage(): React.JSX.Element {
+
+import AboutSection from './HomePage/sections/About';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
+      <AboutSection />
 
   <NotfallSection />
 

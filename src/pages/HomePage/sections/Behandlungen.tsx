@@ -27,7 +27,7 @@ export default function BehandlungenSection(): React.JSX.Element {
             {
               title: "Kronen & Brücken",
               description: "Vollkeramik für natürliche Ästhetik.",
-              imageSrc: "http://img.b2bpic.net/free-photo/dentist-examining-female-patient-with-teeth-shades_107420-74153.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/dentist-examining-female-patient-with-teeth-shades_107420-74153.jpg?_wi=2",
             },
             {
               title: "Implantate",

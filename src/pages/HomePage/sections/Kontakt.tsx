@@ -7,7 +7,7 @@ export default function KontaktSection(): React.JSX.Element {
   return (
     <div data-webild-section="kontakt" data-section="kontakt" id="kontakt">
       <ContactSplitForm
-        imageSrc="http://img.b2bpic.net/free-photo/front-view-female-veterinarian-writing-notes-yellow-wall_179666-12522.jpg?_wi=1"
+        imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615156363-0of1pg65.jpg"
         textAnimation="slide-up"
         buttonText="Nachricht senden"
         tag="Kontakt"

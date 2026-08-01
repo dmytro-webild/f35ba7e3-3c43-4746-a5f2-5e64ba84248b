@@ -15,7 +15,7 @@ export default function BehandlungenSection(): React.JSX.Element {
           description="Von der Vorsorge bis zur Ästhetik in erfahrenen Händen."
           items={[
             {
-              title: "Dentalhygiene",
+              title: "Zahnärztin",
               description: "Gründliche Reinigung für ein gesundes Lächeln.",
               imageSrc: "http://img.b2bpic.net/free-photo/dentist-cleaning-child-s-teeth_23-2149195891.jpg",
             },

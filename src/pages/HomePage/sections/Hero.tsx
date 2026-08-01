@@ -10,7 +10,7 @@ export default function HeroSection(): React.JSX.Element {
         tag="Familienpraxis im Säuliamt"
         imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116746-lk0uxscs.jpg"
         textAnimation="fade-blur"
-        description="Willkommen in der Zahnarztpraxis Obfelden. Dr. med. dent. Boris Dobler und sein Team bieten Ihnen eine moderne, prophylaxeorientierte Betreuung in entspannter Atmosphäre."
+        description="Willkommen in der Inhaberpraxis Obfelden. Dr. med. dent. Boris Dobler und sein Team bieten Ihnen eine moderne, prophylaxeorientierte Betreuung in entspannter Atmosphäre."
         title="Zahnmedizin, die sich Zeit nimmt."
         primaryButton={{"href":"#kontakt","text":"Termin anfragen"}}
         secondaryButton={{"href":"tel:+41447600405","text":"Jetzt anrufen"}}

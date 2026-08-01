@@ -17,22 +17,22 @@ export default function VorteileSection(): React.JSX.Element {
             {
               title: "Ausreichend Zeit",
               description: "Keine Hektik, wir nehmen uns Zeit für Ihre Fragen.",
-              imageSrc: "http://img.b2bpic.net/free-photo/medication-time-with-clipboard_23-2148550938.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615162931-0r2nnijf.jpg",
             },
             {
               title: "Transparenz",
               description: "Klare, verbindliche Kostenvoranschläge ohne Überraschungen.",
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-female-veterinarian-writing-notes-yellow-wall_179666-12522.jpg?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615172154-doss8cxc.jpg",
             },
             {
               title: "Prophylaxe",
               description: "Unser Fokus liegt auf dem Erhalt Ihrer natürlichen Zähne.",
-              imageSrc: "http://img.b2bpic.net/free-photo/dental-hygiene-concept-with-tooth_23-2150273617.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615200140-j9ompiub.jpg",
             },
             {
               title: "Familienfreundlich",
               description: "Für Gross und Klein, mit viel Empathie.",
-              imageSrc: "http://img.b2bpic.net/free-photo/cheerful-kid-sitting-chair-dentist-office-visit-bad-tooth-treatment-parent-disscusing-with-doctor-child-with-her-mother-teeth-check-up-with-stomatolog-sitting-chair_482257-12025.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615206117-v1bdkgcy.jpg",
             },
           ]}
           textAnimation="slide-up"

@@ -8,7 +8,7 @@ export default function HeroSection(): React.JSX.Element {
     <div data-webild-section="hero" data-section="hero" id="hero">
       <HeroOverlay
         tag="Familienpraxis im Säuliamt"
-        imageSrc="http://img.b2bpic.net/free-photo/nobody-empty-waiting-room-lobby-with-desktop-reception-helping-patients-with-medical-insurance-attend-checkup-visit-appointment-waiting-area-with-counter-hospital_482257-47691.jpg"
+        imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116746-lk0uxscs.jpg"
         textAnimation="fade-blur"
         description="Willkommen in der Zahnarztpraxis Obfelden. Dr. med. dent. Boris Dobler und sein Team bieten Ihnen eine moderne, prophylaxeorientierte Betreuung in entspannter Atmosphäre."
         title="Zahnmedizin, die sich Zeit nimmt."

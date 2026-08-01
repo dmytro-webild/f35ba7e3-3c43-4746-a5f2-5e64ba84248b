@@ -9,7 +9,7 @@ export default function Layout() {
   const navItems = [
   {
     "name": "Praxis",
-    "href": "#praxis"
+    "href": "#about"
   },
   {
     "name": "Team",
@@ -17,7 +17,7 @@ export default function Layout() {
   },
   {
     "name": "Patienten",
-    "href": "#patienten"
+    "href": "#testimonial"
   },
   {
     "name": "Kontakt",

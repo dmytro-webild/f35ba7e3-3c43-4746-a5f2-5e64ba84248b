@@ -22,7 +22,7 @@ export default function VorteileSection(): React.JSX.Element {
             {
               title: "Transparenz",
               description: "Klare, verbindliche Kostenvoranschläge ohne Überraschungen.",
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-female-veterinarian-writing-notes-yellow-wall_179666-12522.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/front-view-female-veterinarian-writing-notes-yellow-wall_179666-12522.jpg?_wi=2",
             },
             {
               title: "Prophylaxe",

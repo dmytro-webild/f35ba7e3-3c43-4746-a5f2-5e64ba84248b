@@ -36,6 +36,8 @@ export default function Layout() {
     "href": "#vorteile"
   },
   { name: "About", href: "#about" },
+  { name: "Testimonial", href: "#testimonial" },
+
 
 ];
 

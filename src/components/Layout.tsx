@@ -12,33 +12,17 @@ export default function Layout() {
     "href": "#praxis"
   },
   {
-    "name": "Behandlungen",
-    "href": "#behandlungen"
-  },
-  {
     "name": "Team",
     "href": "#team"
   },
   {
-    "name": "Notfall",
-    "href": "#notfall"
+    "name": "Patienten",
+    "href": "#patienten"
   },
   {
     "name": "Kontakt",
     "href": "#kontakt"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Vorteile",
-    "href": "#vorteile"
-  },
-  { name: "About", href: "#about" },
-  { name: "Testimonial", href: "#testimonial" },
-
-
+  }
 ];
 
   return (
@@ -47,6 +31,7 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarCentered
       logo="Zahnarztpraxis Obfelden"
+      logoImageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785616524172-bjx3j6mt.png"
       ctaButton={{
         text: "Termin anfragen",
         href: "#kontakt",

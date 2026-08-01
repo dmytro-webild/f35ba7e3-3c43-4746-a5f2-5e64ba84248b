@@ -1,4 +1,3 @@
-import FooterBasic from '@/components/sections/footer/FooterBasic';
 import NavbarCentered from '@/components/ui/NavbarCentered';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
@@ -42,11 +41,11 @@ export default function Layout() {
         <Outlet />
       </main>
       <SectionErrorBoundary name="footer">
-        <footer className="w-full bg-[#6D7A8C] text-white pt-24 pb-48 font-sans text-left">
-          <div className="w-content-width mx-auto pl-8 md:pl-12 pr-4 md:pr-0">
-            <div className="flex flex-col md:flex-row gap-12 md:gap-0">
+        <footer className="w-full bg-[#6D7A8C] text-white font-sans text-left">
+          <div className="w-content-width mx-auto pl-8 pr-4 md:pr-0">
+            <div className="flex flex-col md:flex-row md:gap-0">
               {/* Column 1 */}
-              <div className="w-full md:w-[30%] flex flex-col gap-12">
+              <div className="w-full md:w-[30%] flex flex-col">
                 <div className="flex flex-col gap-2 leading-relaxed">
                   <p className="font-bold text-xl">Zahnarztpraxis Obfelden</p>
                   <p>Ottenbacherstrasse 25</p>
@@ -65,7 +64,7 @@ export default function Layout() {
               <div className="md:hidden h-[1px] w-full bg-white/50 my-4"></div>
 
               {/* Column 2 */}
-              <div className="w-full md:w-[35%] flex flex-col gap-12">
+              <div className="w-full md:w-[35%] flex flex-col">
                 <div className="flex flex-col gap-2 leading-relaxed">
                   <p className="text-xl">Telefon</p>
                   <p>+41 44 760 04 05</p>

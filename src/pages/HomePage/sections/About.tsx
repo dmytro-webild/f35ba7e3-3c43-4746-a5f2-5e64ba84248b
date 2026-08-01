@@ -8,7 +8,7 @@ export default function AboutSection(): React.JSX.Element {
     <div data-webild-section="about" data-section="about" id="about">
       <AboutFeaturesSplit
         title="Ihre Zahngesundheit im Mittelpunkt"
-        imageSrc="http://img.b2bpic.net/free-photo/dentist-examining-female-patient-with-teeth-shades_107420-74153.jpg?_wi=1"
+        imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116745-26x818xn.jpg"
         textAnimation="slide-up"
         tag="Über uns"
         description="Wir bieten Ihnen eine umfassende zahnmedizinische Betreuung in einer entspannten Atmosphäre."

@@ -14,7 +14,8 @@ import KontaktSection from './HomePage/sections/Kontakt';
 
 
 import AboutSection from './HomePage/sections/About';
-import TestimonialSection from './HomePage/sections/Testimonial';export default function HomePage(): React.JSX.Element {
+import TestimonialSection from './HomePage/sections/Testimonial';
+import FooterSection from './HomePage/sections/Footer';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
@@ -30,6 +31,7 @@ import TestimonialSection from './HomePage/sections/Testimonial';export default 
   <FaqSection />
 
   <KontaktSection />
+          <FooterSection />
     </>
   );
 }

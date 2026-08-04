@@ -66,36 +66,8 @@ export default function Layout() {
           ],
         },
         {
-          title: "Telefon",
+          title: "Notfälle",
           items: [
-            {
-              label: "+41 44 760 04 05",
-              href: "tel:+41447600405",
-            },
-            {
-              label: "Montag",
-              href: "#",
-            },
-            {
-              label: "07:30 – 12:00 und 13:00 – 16:00",
-              href: "#",
-            },
-            {
-              label: "Dienstag bis Freitag",
-              href: "#",
-            },
-            {
-              label: "07:30 – 12:00 und 13:00 – 17:00",
-              href: "#",
-            },
-            {
-              label: "Donnerstag Morgen geschlossen",
-              href: "#",
-            },
-            {
-              label: "Notfälle",
-              href: "#",
-            },
             {
               label: "+41 44 760 04 05",
               href: "tel:+41447600405",

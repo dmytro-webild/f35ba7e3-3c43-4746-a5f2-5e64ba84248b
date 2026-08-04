@@ -45,7 +45,7 @@ export default function Layout() {
         <FooterBasic
       columns={[
         {
-          title: "Kontakt",
+          title: "Zahnarztpraxis Obfelden",
           items: [
             {
               label: "Ottenbacherstrasse 25",
@@ -59,21 +59,74 @@ export default function Layout() {
               label: "+41 44 760 04 05",
               href: "tel:+41447600405",
             },
+            {
+              label: "praxis@zahnarztpraxis-obfelden.ch",
+              href: "mailto:praxis@zahnarztpraxis-obfelden.ch",
+            },
           ],
         },
         {
-          title: "Öffnungszeiten",
+          title: "Telefon",
           items: [
             {
-              label: "Mo: 07:30–16:00",
+              label: "+41 44 760 04 05",
+              href: "tel:+41447600405",
+            },
+            {
+              label: "Montag",
               href: "#",
             },
             {
-              label: "Di-Fr: 07:30–17:00",
+              label: "07:30 – 12:00 und 13:00 – 16:00",
               href: "#",
             },
             {
-              label: "Sa: Auf Anfrage",
+              label: "Dienstag bis Freitag",
+              href: "#",
+            },
+            {
+              label: "07:30 – 12:00 und 13:00 – 17:00",
+              href: "#",
+            },
+            {
+              label: "Donnerstag Morgen geschlossen",
+              href: "#",
+            },
+            {
+              label: "Notfälle",
+              href: "#",
+            },
+            {
+              label: "+41 44 760 04 05",
+              href: "tel:+41447600405",
+            },
+            {
+              label: "Sie werden automatisch mit dem zuständigen Notfall-Zahnarzt aus der Region verbunden.",
+              href: "#",
+            },
+          ],
+        },
+        {
+          title: "Behandlungszeiten",
+          items: [
+            {
+              label: "Montag 07:30 – 12:00 13:00 – 17:00",
+              href: "#",
+            },
+            {
+              label: "Dienstag 07:30 – 12:00 13:00 – 19:00",
+              href: "#",
+            },
+            {
+              label: "Mittwoch 07:30 – 12:00 13:00 – 17:00",
+              href: "#",
+            },
+            {
+              label: "Donnerstag geschlossen 13:00 – 19:00",
+              href: "#",
+            },
+            {
+              label: "Freitag 07:30 – 12:00 13:00 – 17:00",
               href: "#",
             },
           ],

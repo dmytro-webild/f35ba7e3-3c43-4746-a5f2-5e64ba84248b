@@ -9,7 +9,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 const members = [
   {
     name: "Boris Dobler",
-    role: "Inhaber - Zahnarzt",
+    role: "Dentalhygienikerin",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg?_wi=1"
   },
   {
@@ -19,12 +19,12 @@ const members = [
   },
   {
     name: "Irène Brandolin",
-    role: "Inhaber - Zahnarzt",
+    role: "Dentalhygienikerin",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-jfm72wzq.jpg?_wi=1"
   },
   {
     name: "Simone Weber",
-    role: "Inhaber - Zahnarzt",
+    role: "Dentalhygienikerin",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-tftmb7p5.jpg?_wi=1"
   },
   {
@@ -87,7 +87,7 @@ const TeamInline = () => (
             />
             <div className="absolute inset-x-6 bottom-6 xl:inset-x-7 xl:bottom-7 2xl:inset-x-8 2xl:bottom-8 flex flex-col text-background">
               <span className="text-2xl font-semibold leading-snug truncate">Boris Dobler</span>
-              <span className="text-base leading-snug truncate">Inhaber - Zahnarzt</span>
+              <span className="text-base leading-snug truncate">Dentalhygienikerin</span>
             </div>
           </div>
 
@@ -113,7 +113,7 @@ const TeamInline = () => (
             />
             <div className="absolute inset-x-6 bottom-6 xl:inset-x-7 xl:bottom-7 2xl:inset-x-8 2xl:bottom-8 flex flex-col text-background">
               <span className="text-2xl font-semibold leading-snug truncate">Irène Brandolin</span>
-              <span className="text-base leading-snug truncate">Inhaber - Zahnarzt</span>
+              <span className="text-base leading-snug truncate">Dentalhygienikerin</span>
             </div>
           </div>
 
@@ -126,7 +126,7 @@ const TeamInline = () => (
             />
             <div className="absolute inset-x-6 bottom-6 xl:inset-x-7 xl:bottom-7 2xl:inset-x-8 2xl:bottom-8 flex flex-col text-background">
               <span className="text-2xl font-semibold leading-snug truncate">Simone Weber</span>
-              <span className="text-base leading-snug truncate">Inhaber - Zahnarzt</span>
+              <span className="text-base leading-snug truncate">Dentalhygienikerin</span>
             </div>
           </div>
 

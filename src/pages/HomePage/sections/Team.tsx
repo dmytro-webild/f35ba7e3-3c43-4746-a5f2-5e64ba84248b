@@ -9,13 +9,13 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 const members = [
   {
     name: "Boris Dobler",
-    role: "Dentalhygienikerin",
+    role: "Inhaber - Zahnarzt",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg?_wi=1"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116748-vlbubvdf.jpg?_wi=1",
     role: "Zahnärztin",
-    name: "Dr. Dr. Claudia Mattig"
+    name: "Claudia Mattig"
   },
   {
     name: "Irène Brandolin",
@@ -29,7 +29,7 @@ const members = [
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615615375-6coxf9kk.jpg?_wi=1",
-    role: "Praxisadministratorin",
+    role: "Dentalassistentin",
     name: "Yvonne Senn"
   },
   {

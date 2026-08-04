@@ -73,7 +73,7 @@ export default function Layout() {
               href: "tel:+41447600405",
             },
             {
-              label: "Sie werden automatisch mit dem zuständigen Notfall-Zahnarzt aus der Region verbunden.",
+              label: (<span className="text-sm max-w-[220px] inline-block text-left leading-tight mt-1">Sie werden automatisch mit dem zuständigen Notfall-Zahnarzt aus der Region verbunden.</span>) as unknown as string,
               href: "#",
             },
           ],

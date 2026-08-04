@@ -10,31 +10,31 @@ const members = [
   {
     name: "Boris Dobler",
     role: "Inhaber - Zahnarzt",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg?_wi=1"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116748-vlbubvdf.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116748-vlbubvdf.jpg?_wi=1",
     role: "Zahnärztin",
     name: "Dr. Dr. Claudia Mattig"
   },
   {
     name: "Irène Brandolin",
     role: "Inhaber - Zahnarzt",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-jfm72wzq.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-jfm72wzq.jpg?_wi=1"
   },
   {
     name: "Simone Weber",
     role: "Inhaber - Zahnarzt",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-tftmb7p5.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-tftmb7p5.jpg?_wi=1"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615615375-6coxf9kk.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615615375-6coxf9kk.jpg?_wi=1",
     role: "Praxisadministratorin",
     name: "Yvonne Senn"
   },
   {
     role: "Praxisadministratorin",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-8av6sp8g.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-8av6sp8g.jpg?_wi=1",
     name: "Lara Schenker"
   }
 ];
@@ -79,7 +79,7 @@ const TeamInline = () => (
       <ScrollReveal variant="slide-up">
         <GridOrCarousel >
           <div className="relative aspect-4/5 rounded overflow-hidden">
-            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg" />
+            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg?_wi=2" />
             <div
               className="absolute inset-x-0 bottom-0 h-1/3 backdrop-blur-xl"
               style={{ maskImage: "linear-gradient(to bottom, transparent, black 60%)" }}
@@ -92,7 +92,7 @@ const TeamInline = () => (
           </div>
 
           <div className="relative aspect-4/5 rounded overflow-hidden">
-            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116748-vlbubvdf.jpg" />
+            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116748-vlbubvdf.jpg?_wi=2" />
             <div
               className="absolute inset-x-0 bottom-0 h-1/3 backdrop-blur-xl"
               style={{ maskImage: "linear-gradient(to bottom, transparent, black 60%)" }}
@@ -105,7 +105,7 @@ const TeamInline = () => (
           </div>
 
           <div className="relative aspect-4/5 rounded overflow-hidden">
-            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-jfm72wzq.jpg" />
+            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-jfm72wzq.jpg?_wi=2" />
             <div
               className="absolute inset-x-0 bottom-0 h-1/3 backdrop-blur-xl"
               style={{ maskImage: "linear-gradient(to bottom, transparent, black 60%)" }}
@@ -118,7 +118,7 @@ const TeamInline = () => (
           </div>
 
           <div className="relative aspect-4/5 rounded overflow-hidden">
-            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-tftmb7p5.jpg" />
+            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-tftmb7p5.jpg?_wi=2" />
             <div
               className="absolute inset-x-0 bottom-0 h-1/3 backdrop-blur-xl"
               style={{ maskImage: "linear-gradient(to bottom, transparent, black 60%)" }}
@@ -131,7 +131,7 @@ const TeamInline = () => (
           </div>
 
           <div className="relative aspect-4/5 rounded overflow-hidden">
-            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615615375-6coxf9kk.jpg" />
+            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785615615375-6coxf9kk.jpg?_wi=2" />
             <div
               className="absolute inset-x-0 bottom-0 h-1/3 backdrop-blur-xl"
               style={{ maskImage: "linear-gradient(to bottom, transparent, black 60%)" }}
@@ -144,7 +144,7 @@ const TeamInline = () => (
           </div>
 
           <div className="relative aspect-4/5 rounded overflow-hidden">
-            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-8av6sp8g.jpg" />
+            <ImageOrVideo imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116747-8av6sp8g.jpg?_wi=2" />
             <div
               className="absolute inset-x-0 bottom-0 h-1/3 backdrop-blur-xl"
               style={{ maskImage: "linear-gradient(to bottom, transparent, black 60%)" }}

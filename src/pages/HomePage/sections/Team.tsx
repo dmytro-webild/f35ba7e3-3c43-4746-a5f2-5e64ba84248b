@@ -8,14 +8,14 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 
 const members = [
   {
-    name: "Boris Dobler",
+    name: "Dr. Boris Dobler",
     role: "Inhaber - Zahnarzt",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg?_wi=1"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116748-vlbubvdf.jpg?_wi=1",
     role: "Zahnärztin",
-    name: "Claudia Mattig"
+    name: "Dr. Claudia Mattig"
   },
   {
     name: "Irène Brandolin",
@@ -86,8 +86,8 @@ const TeamInline = () => (
               aria-hidden="true"
             />
             <div className="absolute inset-x-6 bottom-6 xl:inset-x-7 xl:bottom-7 2xl:inset-x-8 2xl:bottom-8 flex flex-col text-background">
-              <span className="text-2xl font-semibold leading-snug truncate">Boris Dobler</span>
-              <span className="text-base leading-snug truncate">Dentalhygienikerin</span>
+              <span className="text-2xl font-semibold leading-snug truncate">Dr. Boris Dobler</span>
+              <span className="text-base leading-snug truncate">Inhaber - Zahnarzt</span>
             </div>
           </div>
 
@@ -99,7 +99,7 @@ const TeamInline = () => (
               aria-hidden="true"
             />
             <div className="absolute inset-x-6 bottom-6 xl:inset-x-7 xl:bottom-7 2xl:inset-x-8 2xl:bottom-8 flex flex-col text-background">
-              <span className="text-2xl font-semibold leading-snug truncate">Dr. Dr. Claudia Mattig</span>
+              <span className="text-2xl font-semibold leading-snug truncate">Dr. Claudia Mattig</span>
               <span className="text-base leading-snug truncate">Zahnärztin</span>
             </div>
           </div>
@@ -139,7 +139,7 @@ const TeamInline = () => (
             />
             <div className="absolute inset-x-6 bottom-6 xl:inset-x-7 xl:bottom-7 2xl:inset-x-8 2xl:bottom-8 flex flex-col text-background">
               <span className="text-2xl font-semibold leading-snug truncate">Yvonne Senn</span>
-              <span className="text-base leading-snug truncate">Praxisadministratorin</span>
+              <span className="text-base leading-snug truncate">Dentalassistentin</span>
             </div>
           </div>
 

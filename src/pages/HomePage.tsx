@@ -14,12 +14,14 @@ import KontaktSection from './HomePage/sections/Kontakt';
 
 
 import AboutSection from './HomePage/sections/About';
-import TestimonialSection from './HomePage/sections/Testimonial';export default function HomePage(): React.JSX.Element {
+import TestimonialSection from './HomePage/sections/Testimonial';
+import OeffnungszeitenSection from './HomePage/sections/Oeffnungszeiten';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
       <AboutSection />
 
+      <OeffnungszeitenSection />
   <VorteileSection />
 
   <TeamSection />

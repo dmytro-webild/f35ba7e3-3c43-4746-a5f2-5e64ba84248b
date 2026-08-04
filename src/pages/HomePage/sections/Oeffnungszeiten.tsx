@@ -106,8 +106,9 @@ export default function OeffnungszeitenSection() {
               </div>
             </ScrollReveal>
           </div>
-          <div className="text-accent text-sm">
-            <p>Note: Cancellations via email will not be accepted! Appointments that cannot be kept must be canceled by phone at least 48 hours in advance!</p>
+          <div className="mt-8 text-foreground/70 text-lg md:text-xl">
+            <p className="mb-4">Hinweis: Abmeldungen per Mail werden nicht akzeptiert!</p>
+            <p>Termine, welche nicht eingehalten werden können, müssen mindestens 48 Stunden vorher telefonisch abgesagt werden!</p>
           </div>
         </div>
       </div>

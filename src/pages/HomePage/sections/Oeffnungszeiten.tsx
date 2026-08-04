@@ -57,11 +57,7 @@ export default function OeffnungszeitenSection() {
                   </tbody>
                 </table>
               </div>
-              <div className="mt-8 text-accent">
-                <p className="mb-4">Sie erreichen uns während unserer Öffnungszeiten unter folgender Telefonnummer oder E-Mail-Adresse:</p>
-                <p className="text-foreground">T +41 44 760 04 05</p>
-                <p><a href="mailto:praxis@zahnarztpraxis-obfelden.ch" className="text-foreground underline hover:text-primary-cta transition-colors">praxis@zahnarztpraxis-obfelden.ch</a></p>
-              </div>
+
             </ScrollReveal>
 
             {/* Behandlungen */}

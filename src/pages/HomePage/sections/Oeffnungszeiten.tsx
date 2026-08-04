@@ -12,7 +12,7 @@ export default function OeffnungszeitenSection() {
             variant="slide-up" 
             tag="h2" 
             className="text-4xl md:text-5xl font-bold text-primary-cta mb-12" 
-            gradientText={false} 
+            gradientText={true} 
           />
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-24 mb-12">

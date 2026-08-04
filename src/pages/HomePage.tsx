@@ -11,27 +11,20 @@ import TeamSection from './HomePage/sections/Team';
 import AblaufSection from './HomePage/sections/Ablauf';
 import FaqSection from './HomePage/sections/Faq';
 import KontaktSection from './HomePage/sections/Kontakt';
-
-
 import AboutSection from './HomePage/sections/About';
 import TestimonialSection from './HomePage/sections/Testimonial';
-import FooterSection from './HomePage/sections/Footer';export default function HomePage(): React.JSX.Element {
+
+export default function HomePage(): React.JSX.Element {
   return (
-<>
-  <HeroSection />
+    <>
+      <HeroSection />
       <AboutSection />
-
-  <VorteileSection />
-
-  <TeamSection />
+      <VorteileSection />
+      <TeamSection />
       <TestimonialSection />
-
-  <AblaufSection />
-
-  <FaqSection />
-
-  <KontaktSection />
-          <FooterSection />
+      <AblaufSection />
+      <FaqSection />
+      <KontaktSection />
     </>
   );
 }

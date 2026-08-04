@@ -22,7 +22,6 @@ export default function Layout() {
     "name": "Kontakt",
     "href": "#kontakt"
   },
-  { name: "Footer", href: "#footer" },
 
 ];
 

@@ -1,12 +1,10 @@
 import React from 'react';
-import TextAnimation from '@/components/ui/TextAnimation';
-import ScrollReveal from '@/components/ui/ScrollReveal';
 
 export default function OeffnungszeitenSection() {
   return (
-    <section id="oeffnungszeiten" data-webild-section="oeffnungszeiten" className="relative w-full py-20 md:py-28 bg-background">
+    <section id="oeffnungszeiten" data-webild-section="oeffnungszeiten" className="relative w-full bg-background">
   <div className="w-content-width mx-auto">
-    <div className="text-center max-w-2xl mx-auto mb-16">
+    <div className="text-center max-w-content-width mx-auto">
       <span className="text-xs uppercase tracking-widest text-accent bg-foreground/5 px-3 py-1 rounded-full border border-foreground/10 inline-block mb-3">
         Öffnungszeiten
       </span>
@@ -18,9 +16,9 @@ export default function OeffnungszeitenSection() {
       </p>
     </div>
 
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-10">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
       {/* Empfang Card */}
-      <div className="card p-6 md:p-8 rounded-2xl h-full flex flex-col justify-between">
+      <div className="card p-6 md:p-8 rounded-theme h-full flex flex-col justify-between">
         <div>
           <div className="flex items-center gap-3 mb-6 pb-4 border-b border-foreground/10">
             <div className="p-2.5 rounded-xl bg-primary-cta/10 text-primary-cta">
@@ -59,7 +57,7 @@ export default function OeffnungszeitenSection() {
       </div>
 
       {/* Behandlungen Card */}
-      <div className="card p-6 md:p-8 rounded-2xl h-full flex flex-col justify-between">
+      <div className="card p-6 md:p-8 rounded-theme h-full flex flex-col justify-between">
         <div>
           <div className="flex items-center gap-3 mb-6 pb-4 border-b border-foreground/10">
             <div className="p-2.5 rounded-xl bg-primary-cta/10 text-primary-cta">
@@ -99,7 +97,7 @@ export default function OeffnungszeitenSection() {
     </div>
 
     {/* Hinweis Banner */}
-    <div className="p-5 md:p-6 rounded-2xl bg-primary-cta/10 border border-primary-cta/20 flex items-start gap-4">
+    <div className="p-5 md:p-6 rounded-theme bg-primary-cta/10 border border-primary-cta/20 flex items-start gap-4">
       <div className="p-2 rounded-lg bg-primary-cta/20 text-primary-cta shrink-0 mt-0.5">
         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <circle cx="12" cy="12" r="10" strokeWidth="2" />

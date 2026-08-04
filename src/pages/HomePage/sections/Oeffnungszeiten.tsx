@@ -110,16 +110,6 @@ export default function OeffnungszeitenSection() {
               </div>
             </ScrollReveal>
           </div>
-
-          <ScrollReveal variant="slide-up" delay={0.2}>
-            <div className="pt-12 border-t border-foreground/10">
-              <h3 className="text-2xl font-medium text-foreground mb-4">Notfälle</h3>
-              <p className="text-accent mb-6 max-w-3xl">
-                Wir sind stets verfügbar für Notfälle. Ausserhalb unserer Öffnungszeiten übernimmt eine andere Zahnarztpraxis den Notfalldienst. Sie werden unter unserer Praxisnummer direkt weitergeleitet.
-              </p>
-              <p className="text-foreground font-medium">T +41 44 760 04 05</p>
-            </div>
-          </ScrollReveal>
         </div>
       </div>
     </section>

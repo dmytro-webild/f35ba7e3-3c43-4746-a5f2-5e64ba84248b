@@ -14,7 +14,7 @@ Dr. med. dent. Dr. Boris Dobler und sein Team bieten Ihnen eine moderne, prophyl
         imageSrc="https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116746-lk0uxscs.jpg"
         title="Zahnmedizin, die sich Zeit nimmt."
         textAnimation="fade-blur"
-        primaryButton={{"href":"#kontakt","text":"Termin anfragen"}}
+        primaryButton={{"href":"#kontakt","text":"E-Mail anfragen"}}
       />
     </div>
   );

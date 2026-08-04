@@ -6,7 +6,7 @@ export default function OeffnungszeitenSection() {
   return (
     <section id="oeffnungszeiten" data-webild-section="oeffnungszeiten" className="relative w-full py-24 bg-background">
       <div className="w-content-width mx-auto">
-        <div className="card p-8 md:p-12 lg:p-16">
+        <div className="card p-8 md:p-12 lg:p-16 rounded-3xl">
           <TextAnimation 
             text="Unsere Öffnungszeiten" 
             variant="slide-up" 

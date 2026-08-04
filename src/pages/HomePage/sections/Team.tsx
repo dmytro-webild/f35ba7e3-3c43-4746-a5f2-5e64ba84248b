@@ -8,14 +8,14 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 
 const members = [
   {
-    name: "Boris Dobler",
+    name: "Dr. Boris Dobler",
     role: "Inhaber - Zahnarzt",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116750-i3yz6s8r.jpg?_wi=1"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HKGri36IciYsoIFAtpu6tRMYxy/uploaded-1785614116748-vlbubvdf.jpg?_wi=1",
     role: "Zahnärztin",
-    name: "Claudia Mattig"
+    name: "Dr. Claudia Mattig"
   },
   {
     name: "Irène Brandolin",
